@@ -1,0 +1,235 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    height: 100vh;
+    padding: 2em;
+    background-color: black;
+    color: white;
+    line-height: 1.5em;
+    justify-content: space-between;
+}
+
+main{
+    margin-top: 300px;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: column;
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+h1{
+    font-size: 2.0rem;
+    margin-bottom: 1em;
+    color: rgb(223, 105, 9);
+
+}
+
+p{
+    font-size: 1.2rem;
+    margin-bottom: 1em;
+}
+
+li{
+    font-size: 1.5rem;
+    margin-bottom: 1em;
+    text-decoration: none;
+    list-style: none;
+}
+
+.container{
+    max-width: 1000px;
+    margin: auto;
+}
+
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header{
+    width: 100%;
+    padding: 30px 4%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transition: 1s;
+    background-color: rgb(238, 129, 5);
+    margin: 10px 0px;
+
+}
+
+header.sticky{
+    background-color: rgb(6, 3, 179);
+    padding: 20px 4%;
+    margin-top: auto;
+}
+
+header.sticky a{
+    color: rgb(228, 94, 4);
+    background-color: rgb(223, 105, 9);
+    color: rgb(3, 6, 184);
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+nav ul{
+    display: flex;
+    gap: 20px;
+    text-decoration: none;
+}
+
+nav ul li{
+    list-style: none;
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+    
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.inicio{
+    max-width: 100px;
+}
+
+.depoimento{
+    padding: 20px;
+    color: white;
+    justify-content: space-between;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+
+.cliente1{
+    border-radius: 100px;
+    width: 100px;
+    height: 100px;
+    
+
+}
+
+.cliente2{
+    border-radius: 100px;
+    width: 100px;
+    height: 100px;
+
+}
+
+
+.cliente3{
+    border-radius: 100px;
+    width: 100px;
+    height: 100px;
+
+}
+
+.depoimento p{
+    font-size: 1.0rem;
+    margin-top: 1em;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: white;
+    color: black;
+    padding: 20px;
+    border-radius: 20px;
+
+}
+
+input, textarea{
+    padding: 10px;
+    border: 10px solid #ccc;
+    border-radius: 5px;
+
+}
+
+button{
+    background-color: rgb(6, 3, 179);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 1.0rem;
+}
+
+div img{
+    display: flex;
+    border: 100px;
+    width: 100px;
+    height: 100px;
+    margin: 0 40px;
+    align-items: start;
+    
+}
+
+.serviço ul li{
+    display: grid;
+    grid-template-columns: 200px;
+    
+}
+
+.contatos{
+    display: flex;
+    flex-direction: column;
+
+}
+
+@media(max-width: 600px) and (min-width: 300px){
+    .depoimento{
+        padding: 10px;
+    color: white;
+    justify-content: space-between;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+
+    }
+
+    .cliente1, .cliente2, .cliente3{
+        border-radius: 100px;
+        width: 80px;
+        height: 80px;
+        margin: 0 40px;
+    }
+
+   .header{
+    width: 100%;
+    padding: 30px 4%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transition: 1s;
+    background-color: rgb(238, 129, 5);
+    margin: 10px 0px;
+   }
+}
+
