@@ -8,19 +8,19 @@
 </head>
 <body>
     <main>
-        <header class="header">
-            <div class="container">
+        <header class="menu">
+            <div class="menu__con">
 
-            <div class="flex">
+            <div class="menu__flex">
                  <img src="logo.png" alt="logo da agência criativa web">
-                <nav>
-                    <ul>
-                       <li><a href="#inicio">Início</a></li>
-                        <li><a href="#sobre">Sobre</a></li>
-                        <li><a href="#serviços">Serviços</a></li>
-                        <li><a href="#comentarios">Comentários</a></li>
-                        <li><a href="#reuniao">Reunião</a></li>
-                        <li><a href="#contato">Contato</a></li>
+                <nav class="menu__nav">
+                    <ul class="menu__lista">
+                       <li class="menu__listas"><a class="menu__listas--ativo" href="#inicio">Início</a></li>
+                        <li class="menu__listas"><a class="menu__listas--ativo" href="#sobre">Sobre</a></li>
+                        <li class="menu__listas"><a class="menu__listas--ativo" href="#serviços">Serviços</a></li>
+                        <li class="menu__listas"><a class="menu__listas--ativo" href="#comentarios">Comentários</a></li>
+                        <li class="menu__listas"><a class="menu__listas--ativo" href="#reuniao">Reunião</a></li>
+                        <li class="menu__listas"><a class="menu__listas--ativo" href="#contato">Contato</a></li>
 
                     </ul>
                 </nav>
@@ -34,16 +34,16 @@
             <img id="inicio" src="banner.avif" alt="banner da agência criativa web">
 
             <h1 id="sobre">Sobre Nós</h1>
-            <p>Somos uma agência dedicada a criar soluções digitais, inovadoras e eficientes.</p>
+            <p class="sobre__nos">Somos uma agência dedicada a criar soluções digitais, inovadoras e eficientes.</p>
 
 
             <h1 id="serviços">Conheça alguns dos nossos serviços</h1>
             <div class="serviço">
-            <ul>
-                <li>Desenvolvimento de Sites</li>
-                <li>Design de Interfaces</li>
-                <li>Marketing Digital</li>
-                <li>Tráfego Pago</li>
+            <ul class="serviço__lista">
+                <li class="serviço__listas">Desenvolvimento de Sites</li>
+                <li class="serviço__listas">Design de Interfaces</li>
+                <li class="serviço__listas">Marketing Digital</li>
+                <li class="serviço__listas">Tráfego Pago</li>
             </ul>
             </div>
 
@@ -73,29 +73,37 @@
 
 
             <h1 id="reuniao">Entre em Contato Conosco:</h1>
-            <form class="form">
+            
+            <div class="form">
+            
+                <form class="form__contato">
                 <label for="nome">Nome:</label>
-                <input type="text" id="nome" name="nome">
+                <input class="form__contatos" type="text" id="nome" name="nome">
 
                 <label for="email">Email:</label>
-                <input type="email" id="email" name="email">
+                <input class="form__contatos" type="email" id="email" name="email">
 
                 <label for="telefone">Telefone:</label>
-                <input type="tel" id="telefone" name="telefone">
+                <input class="form__contatos" type="tel" id="telefone" name="telefone">
 
                 <label for="mensagem">Mensagem:</label>
-                <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+                <textarea class="form__texto" id="mensagem" name="mensagem" rows="5"></textarea>
 
                 <button type="submit">Enviar</button>
-            </form>
+            
+                </form>
+            </div>
 
             <div class="contatos">
-            <h1 id="contato">Nossos Contatos:</h1>
-            <p>Email: <a href="mailto:contato@agenciacriativaweb.com">contato@agenciacriativaweb.com</a></p>
-            <p>Telefone: (11) 99876-4532</p>
-            <p>Endereço: Rua das Pedrinhas, 01 - São Paulo/SP</p>
+            <h1 class="contatos__item">Nossos Contatos:</h1>
+            <p class="contatos__pri">Email: <a href="mailto: contato@agenciacriativaweb.com"> contato@agenciacriativaweb.com</a></p>
+            <p class="contatos__pri">Telefone: (11) 99876-4532</p>
+            <p class="contatos__pri">Endereço: Rua das Pedrinhas, 01 - São Paulo/SP</p>
             </div>
         </section>
+        
+        
+        <footer class="rodape">@ 2026 Agência Criativa Web. Todos os direitos reservados.</footer>
     </main>
 </body>
 </html>

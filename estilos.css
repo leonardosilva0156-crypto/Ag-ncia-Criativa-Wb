@@ -46,18 +46,18 @@ li{
     list-style: none;
 }
 
-.container{
+.menu__con{
     max-width: 1000px;
     margin: auto;
 }
 
-.flex{
+.menu__flex{
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-header{
+.menu{
     width: 100%;
     padding: 30px 4%;
     position: fixed;
@@ -69,29 +69,13 @@ header{
 
 }
 
-header.sticky{
-    background-color: rgb(6, 3, 179);
-    padding: 20px 4%;
-    margin-top: auto;
-}
-
-header.sticky a{
-    color: rgb(228, 94, 4);
-    background-color: rgb(223, 105, 9);
-    color: rgb(3, 6, 184);
-    border: none;
-    padding: 10px 20px;
-    font-size: 16px;
-    cursor: pointer;
-}
-
-nav ul{
+.menu__lista{
     display: flex;
     gap: 20px;
     text-decoration: none;
 }
 
-nav ul li{
+.menu__listas{
     list-style: none;
     background-color: white;
     color: black;
@@ -102,7 +86,7 @@ nav ul li{
     
 }
 
-nav ul li a{
+.menu__listas{
     text-decoration: none;
     color: black;
     justify-content: space-between;
@@ -113,6 +97,12 @@ nav ul li a{
 
 .inicio{
     max-width: 100px;
+}
+
+.sobre__nos{
+    font-size: 2rem;
+    margin-bottom: 1em;
+    padding: 10px;
 }
 
 .depoimento{
@@ -130,6 +120,7 @@ nav ul li a{
     border-radius: 100px;
     width: 100px;
     height: 100px;
+    background-color: white;
     
 
 }
@@ -155,21 +146,36 @@ nav ul li a{
 }
 
 .form{
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
     background-color: white;
     color: black;
-    padding: 20px;
-    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    border: 5px solid orange;
+}
+
+.form__contato {
+    display: flex;
+    flex-direction: column;
+
 
 }
 
-input, textarea{
-    padding: 10px;
-    border: 10px solid #ccc;
-    border-radius: 5px;
+.form__contatos{
+   padding: 10px;
+   margin-bottom: 1em;
+   justify-content: space-between;
+   border: 5px solid gray;
+   border-radius: 10px;
+}
 
+.form__texto{
+    padding: 10px;
+    margin-bottom: 1em;
+    justify-content: space-between;
+    border: 5px solid gray;
+    border-radius: 10px;
 }
 
 button{
@@ -191,9 +197,27 @@ div img{
     
 }
 
-.serviço ul li{
+.serviço {
     display: grid;
     grid-template-columns: 200px;
+    
+}
+
+.serviço__lista{
+    font-size: 1.5rem;
+    margin-bottom: 1em;
+    display: flex;
+    flex-direction: row;
+}
+
+.serviço__listas{
+    list-style: none;
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 0 30px;
+    font-size: 1.2rem;
     
 }
 
@@ -201,6 +225,27 @@ div img{
     display: flex;
     flex-direction: column;
 
+}
+.contatos__item{
+    font-size: 1.5rem;
+    margin-bottom: 1em;
+    align-items: start;
+}
+
+.contatos__pri{
+    font-size: 1.2rem;
+    margin-bottom: 1em;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-decoration: none;
+    
+}
+
+.rodape{
+    text-align: center;
+    padding: 20px;
+    align-items: center;
 }
 
 @media(max-width: 600px) and (min-width: 300px){
@@ -221,7 +266,7 @@ div img{
         margin: 0 40px;
     }
 
-   .header{
+   .menu{
     width: 100%;
     padding: 30px 4%;
     position: fixed;
@@ -231,5 +276,53 @@ div img{
     background-color: rgb(238, 129, 5);
     margin: 10px 0px;
    }
+}
+
+@media(max-width:2000px) and (min-width: 601px){
+    .depoimento{
+        padding: 20px;
+        color: white;
+        justify-content: space-between;
+        border-radius: 20px;
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .cliente1, .cliente2, .cliente3{
+        border-radius: 100px;
+        width: 100px;
+        height: 100px;
+        margin: 0 40px;
+        background-color: white;
+    }
+
+    .menu{
+        width: 100%;
+        padding: 30px 4%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        transition: 1s;
+        background-color: rgb(238, 129, 5);
+        margin: 10px 0px;
+
+    }
+
+    .serviço, .serviço__lista, .serviço__listas{
+        display: flex;
+        flex-direction: row;
+        padding: 60px;
+    }
+
+    .form, .form__contato, .form__contatos, .form__texto{
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+        width: 80%;
+        height: 80%;
+        align-items: center;
+      
+    }
 }
 
