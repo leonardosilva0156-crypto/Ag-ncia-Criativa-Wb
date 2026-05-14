@@ -31,19 +31,6 @@ h1{
     font-size: 2.0rem;
     margin-bottom: 1em;
     color: rgb(223, 105, 9);
-
-}
-
-p{
-    font-size: 1.2rem;
-    margin-bottom: 1em;
-}
-
-li{
-    font-size: 1.5rem;
-    margin-bottom: 1em;
-    text-decoration: none;
-    list-style: none;
 }
 
 .menu__con{
@@ -69,30 +56,38 @@ li{
 
 }
 
-.menu__lista{
-    display: flex;
-    gap: 20px;
-    text-decoration: none;
+.menu__logo{
+    width: 100px;
+    border-radius: 100px;
+    align-items: start;
 }
 
-.menu__listas{
-    list-style: none;
-    background-color: white;
-    color: black;
-    padding: 10px 20px;
-    border-radius: 5px;
-    text-decoration: none;
-    display: inline-block;
+.menu__nav{
+    display: flex;
+    flex-direction: row;
+
+}
+
+.menu__ul{
+    display: flex;
+    flex-direction: row;
+    background-color: transparent;
     
 }
 
 .menu__listas{
-    text-decoration: none;
-    color: black;
-    justify-content: space-between;
-    display: flex;
-    flex-direction: column;
+    padding: 1em;
+    list-style: none;
 
+}
+
+.menu__listas--ativo{
+    background-color: rgb(42, 46, 233);
+    color: rgb(240, 130, 5);
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .inicio{
@@ -116,33 +111,26 @@ li{
     
 }
 
-.cliente1{
-    border-radius: 100px;
+.depoimento__img{
+    border-radius: 100px;;
     width: 100px;
     height: 100px;
     background-color: white;
+    color: black;
+    border: 5px solid orange;
     
 
 }
 
-.cliente2{
-    border-radius: 100px;
-    width: 100px;
-    height: 100px;
-
-}
-
-
-.cliente3{
-    border-radius: 100px;
-    width: 100px;
-    height: 100px;
-
-}
-
-.depoimento p{
+.depoimento__texto{
     font-size: 1.0rem;
     margin-top: 1em;
+}
+
+.depoimento__nome{
+    font-size: 1.2rem;
+   font-weight: bold;
+   margin-top: 1em;
 }
 
 .form{
@@ -162,7 +150,8 @@ li{
 
 }
 
-.form__contatos{
+.form__input{
+    font-size: 1.2rem;
    padding: 10px;
    margin-bottom: 1em;
    justify-content: space-between;
@@ -171,6 +160,7 @@ li{
 }
 
 .form__texto{
+    font-size: 1.2rem;
     padding: 10px;
     margin-bottom: 1em;
     justify-content: space-between;
@@ -187,23 +177,13 @@ button{
     font-size: 1.0rem;
 }
 
-div img{
-    display: flex;
-    border: 100px;
-    width: 100px;
-    height: 100px;
-    margin: 0 40px;
-    align-items: start;
-    
-}
-
 .serviço {
     display: grid;
     grid-template-columns: 200px;
     
 }
 
-.serviço__lista{
+.serviço__ul{
     font-size: 1.5rem;
     margin-bottom: 1em;
     display: flex;
@@ -289,7 +269,7 @@ div img{
 
     }
 
-    .cliente1, .cliente2, .cliente3{
+    .depoimento__img{
         border-radius: 100px;
         width: 100px;
         height: 100px;
@@ -315,7 +295,8 @@ div img{
         padding: 60px;
     }
 
-    .form, .form__contato, .form__contatos, .form__texto{
+    .form, .form__contato, .form__input, .form__texto{
+        font-size: 1.2rem;
         display: flex;
         flex-direction: column;
         padding: 10px;
@@ -324,5 +305,6 @@ div img{
         align-items: center;
       
     }
+
 }
 
