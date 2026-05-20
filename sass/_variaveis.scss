@@ -1,0 +1,21 @@
+@use 'base';
+
+$cor-primaria: orange;
+$cor-secundaria: blue;
+$margem-primaria: 20px;
+$margem-secundaria: 10px;
+$margem-auto: auto;
+$decoracao: none; 
+
+
+h1{
+    font-size: base.$espacamento-primario * 2;
+    margin-bottom: base.$espacamento-primario;
+    color: $cor-primaria;
+}
+
+.sobre__nos{
+    font-size: base.$espacamento-primario * 2;
+    margin-bottom: base.$espacamento-primario;
+    padding: $margem-secundaria;
+}

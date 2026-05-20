@@ -1,0 +1,77 @@
+@use 'variaveis';
+@use 'base';
+@use 'layout';
+@use 'mixins';
+
+
+
+button{
+    background-color: variaveis.$cor-secundaria;
+    color: base.$cor-texto;
+    @include mixins.raio-borda;
+    padding: base.$espacamento-primario;
+    font-size: base.$espacamento-primario;
+}
+
+.menu{
+    width: layout.$largura;
+    padding: variaveis.$margem-primaria;
+    position: base.$posicao;
+    top: base.$margem-topo;
+    left: 0;
+    transition: 1s;
+    background-color: variaveis.$cor-primaria;
+    margin: variaveis.$margem-primaria base.$margem-topo;
+
+    &__con{
+    max-width: layout.$altura;
+    margin: variaveis.$margem-auto;
+}
+
+&__flex{
+    display: layout.$display-primario;
+    justify-content: layout.$flex-justificar;
+    align-items: layout.$alinhamneto-primario;
+}
+
+
+&__logo{
+    width: layout.$largura;
+    border-radius: layout.$largura;
+    align-items: layout.$alinhamento-secundario;
+}
+
+&__nav{
+    display: layout.$display-primario;
+    flex-direction: layout.$flex-direcao-secundaria;
+
+}
+
+&__ul{
+    display: layout.$display-primario;
+    flex-direction: layout.$flex-direcao-secundaria;
+    background-color: transparent;
+    
+}
+
+&__listas{
+    padding: base.$espacamento-primario;
+    list-style: variaveis.$decoracao;
+
+}
+
+&__listas--ativo{
+    background-color: variaveis.$cor-secundaria;
+    color: base.$cor-texto;
+    padding: base.$espacamento-primario;
+    @include mixins.raio-borda;
+    text-decoration: variaveis.$decoracao;
+    font-family: base.$fonte;
+}
+
+}
+
+
+
+
+

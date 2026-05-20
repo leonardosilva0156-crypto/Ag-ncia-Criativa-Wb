@@ -112,7 +112,7 @@ h1{
 }
 
 .depoimento__img{
-    border-radius: 100px;;
+    border-radius: 100px;
     width: 100px;
     height: 100px;
     background-color: white;
@@ -225,7 +225,7 @@ button{
 .rodape{
     text-align: center;
     padding: 20px;
-    align-items: center;
+    
 }
 
 @media(max-width: 600px) and (min-width: 300px){

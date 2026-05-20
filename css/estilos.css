@@ -1,0 +1,207 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  font-family: "Arial, Helvetica, sans-serif;";
+  font-size: 32px;
+  background-color: black;
+  color: white;
+  height: 100vh;
+}
+
+& __texto {
+  font-size: 16px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 16px;
+  color: orange;
+}
+
+.sobre__nos {
+  font-size: 32px;
+  margin-bottom: 16px;
+  padding: 10px;
+}
+
+main {
+  margin-top: 100vh;
+  justify-content: space-between;
+  display: flex;
+  flex-direction: column;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inicio {
+  max-width: 100vh;
+}
+
+.depoimento {
+  padding: 20px;
+  color: white;
+  justify-content: space-between;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.depoimento__img {
+  border-radius: 100px;
+  width: 100px;
+  height: 100px;
+  background-color: white;
+  color: black;
+  border: 5px solid orange;
+}
+.depoimento__texto {
+  font-size: 16px;
+  margin-top: 16px;
+}
+.depoimento__nome {
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 16px;
+}
+
+.form {
+  background-color: white;
+  color: black;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  border: 5px solid orange;
+}
+.form__contato {
+  display: flex;
+  flex-direction: column;
+}
+.form__input {
+  font-size: 19.2px;
+  padding: 10px;
+  margin-bottom: 16px;
+  justify-content: space-between;
+  border: 5px solid gray;
+  border-radius: 10px;
+}
+.form__texto {
+  font-size: 19.2px;
+  padding: 10px;
+  margin-bottom: 16px;
+  justify-content: space-between;
+  border: 5px solid gray;
+  border-radius: 10px;
+}
+.form__ul {
+  font-size: 24px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+}
+.form__listas {
+  list-style: none;
+  background-color: white;
+}
+.form__ul {
+  font-size: 24px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+}
+.form__listas {
+  list-style: none;
+  background-color: white;
+  color: black;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 0 30px;
+  font-size: 19.2px;
+}
+
+.contatos {
+  display: flex;
+  flex-direction: column;
+}
+.contatos__item {
+  font-size: 24px;
+  margin-bottom: 16px;
+  align-items: flex-start;
+}
+.contatos__pri {
+  font-size: 19.2px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+}
+
+.rodape {
+  text-align: center;
+  padding: 20px;
+}
+
+button {
+  background-color: blue;
+  color: white;
+  border-radius: 5px;
+  padding: 16px;
+  font-size: 16px;
+}
+
+.menu {
+  width: 100%;
+  padding: 20px;
+  position: fixed;
+  top: 0px;
+  left: 0;
+  transition: 1s;
+  background-color: orange;
+  margin: 20px 0px;
+}
+.menu__con {
+  max-width: 100vh;
+  margin: auto;
+}
+.menu__flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.menu__logo {
+  width: 100%;
+  border-radius: 100%;
+  align-items: flex-start;
+}
+.menu__nav {
+  display: flex;
+  flex-direction: row;
+}
+.menu__ul {
+  display: flex;
+  flex-direction: row;
+  background-color: transparent;
+}
+.menu__listas {
+  padding: 16px;
+  list-style: none;
+}
+.menu__listas--ativo {
+  background-color: blue;
+  color: white;
+  padding: 16px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-family: "Arial, Helvetica, sans-serif;";
+}
+
+/*# sourceMappingURL=estilos.css.map */

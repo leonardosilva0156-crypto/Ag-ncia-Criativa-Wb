@@ -1,0 +1,30 @@
+
+$espacamento-primario: 16px;
+$fonte: 'Arial, Helvetica, sans-serif;';
+$margem-topo: 0px;
+$cor-texto: white;
+$cor-fundo: black;
+$posicao: fixed;
+$altura: 100vh;
+
+
+*{
+    margin: $margem-topo;
+    padding: $margem-topo;
+}
+
+body{
+    font-family: $fonte;
+    font-size: $espacamento-primario *2;
+    background-color: $cor-fundo;
+    color: $cor-texto;
+    height: $altura;
+}
+
+&       __texto{
+    font-size: $espacamento-primario;
+    margin-top: $espacamento-primario;
+    margin-bottom: $espacamento-primario;
+
+
+}

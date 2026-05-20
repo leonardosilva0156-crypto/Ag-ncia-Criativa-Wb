@@ -1,0 +1,172 @@
+@use 'variaveis';
+@use 'base';
+@use 'mixins';
+
+
+$display-primario: flex;
+$display-secundario: grid;
+$flex-direcao: column;
+$flex-direcao-secundaria: row;
+$flex-justificar: space-between;
+$alinhamneto-primario: center;
+$alinhamento-secundario: flex-start;
+$borda-circular: 100px;
+$altura: 100vh;
+$largura: 100%;
+
+
+main{
+    margin-top: $altura;
+    justify-content: $flex-justificar;
+    display: $display-primario;
+    flex-direction: $flex-direcao;
+}
+
+section{
+    display: $display-primario;
+    flex-direction: $flex-direcao;
+    gap: variaveis.$margem-primaria;
+}
+
+
+
+.inicio{
+    max-width: $altura;
+}
+
+
+.depoimento{
+    padding: variaveis.$margem-primaria;
+    color: base.$cor-texto;
+    justify-content: $flex-justificar;
+    border-radius: variaveis.$margem-primaria;
+    display: $display-primario;
+    flex-direction: $flex-direcao;
+
+    &__img{
+    @include mixins.borda-circular;
+    width: $borda-circular;
+    height: $borda-circular;
+    background-color: base.$cor-texto;
+    color: base.$cor-fundo;
+    border: 5px solid variaveis.$cor-primaria;
+    
+
+}
+    
+&__texto{
+    font-size: base.$espacamento-primario;
+    margin-top: base.$espacamento-primario;
+}
+
+&__nome{
+    font-size: base.$espacamento-primario;;
+   font-weight: bold;
+   margin-top: base.$espacamento-primario;
+}
+    
+}
+
+   
+
+
+
+
+
+.form{
+    background-color: base.$cor-texto;
+    color: base.$cor-fundo;
+    padding: variaveis.$margem-primaria * 2;
+    display: $display-primario;
+    flex-direction: $flex-direcao;
+    @include mixins.borda-arredondada;
+    border: 5px solid variaveis.$cor-primaria;
+
+
+&__contato {
+    display: $display-primario;
+    flex-direction: $flex-direcao;
+
+
+    }
+
+    &__input{
+    font-size: base.$espacamento-primario * 1.2;
+   padding: variaveis.$margem-secundaria;
+   margin-bottom: base.$espacamento-primario;
+   justify-content: $flex-justificar;
+   border: 5px solid gray;
+   @include mixins.borda-arredondada;
+}
+
+&__texto{
+    font-size: base.$espacamento-primario * 1.2;
+    padding: variaveis.$margem-secundaria;
+    margin-bottom: base.$espacamento-primario;
+    justify-content: $flex-justificar;
+    border: 5px solid gray;
+    @include mixins.borda-arredondada;
+}
+
+    &__ul{
+    font-size: base.$espacamento-primario * 1.5;
+    margin-bottom: base.$espacamento-primario;
+    display: $display-primario;
+    flex-direction: $flex-direcao;
+}
+
+    &__listas{
+    list-style: none;
+    background-color: white;
+
+    }
+    &__ul{
+    font-size: base.$espacamento-primario * 1.5;
+    margin-bottom: base.$espacamento-primario;
+    display: $display-primario;
+    flex-direction: $flex-direcao;
+}
+
+    &__listas{
+    list-style: variaveis.$decoracao;
+    background-color: base.$cor-texto;
+    color: base.$cor-fundo;
+    padding: variaveis.$margem-secundaria;
+    border-radius: variaveis.$margem-secundaria;
+    margin: 0 30px;
+    font-size: base.$espacamento-primario * 1.2;
+    
+}
+
+
+}
+
+
+.contatos{
+    display: $display-primario;
+    flex-direction: $flex-direcao;
+
+    &__item{
+    font-size: base.$espacamento-primario * 1.5;
+    margin-bottom: base.$espacamento-primario;
+    align-items: $alinhamento-secundario;
+    }
+
+    &__pri{
+    font-size: base.$espacamento-primario * 1.2;
+    margin-bottom: base.$espacamento-primario;
+    display: $display-primario;
+    flex-direction: $flex-direcao;
+    align-items: $alinhamneto-primario;
+    text-decoration: variaveis.$decoracao;
+    
+    }
+
+}
+    
+
+.rodape{
+    text-align: $alinhamneto-primario;
+    padding: variaveis.$margem-primaria;
+    
+}
